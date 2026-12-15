@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Residential land at Red Rock Estate, Papua New Guinea.">
+  <title>Red Rock Estate | Residential Land</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="ecoverde-inspired.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="header">
+    <a class="brand" href="#home"><img src="assets/images/branding/red-rock-estate-official-logo.jpg" alt="Red Rock Estate — A New Standard of Living"></a>
+    <button id="menu" class="menu-toggle" aria-controls="nav" aria-expanded="false">Menu</button>
+    <nav id="nav" aria-label="Primary navigation"><a href="#estate">Estate</a><a href="#land">Available land</a><a href="#progress">Progress</a><a href="#contact">Contact</a></nav>
+    <a class="header-cta" href="#contact">Book a visit</a>
+  </header>
+  <main id="main">
+    <section class="hero ecoverde-hero" id="home">
+      <img class="hero-background" src="assets/images/estate/estate-landscape.webp" alt="Mountain landscape surrounding Red Rock Estate">
+      <div class="hero-shade"></div>
+      <div class="shell hero-centered"><p class="eyebrow light">Red Rock Estate · Papua New Guinea</p><h1>Find the right land<br>for your <em>future.</em></h1><p class="hero-summary">Explore residential blocks in a growing estate designed for family life.</p></div>
+      <form class="hero-search-panel" action="#land" aria-label="Find land at Red Rock Estate"><label><span>Keyword</span><input name="keyword" placeholder="Search by block name"></label><label><span>Land type</span><select name="type"><option>Residential land</option></select></label><label><span>Availability</span><select name="availability"><option value="available">Available now</option><option value="">All blocks</option></select></label><button class="button button-search" type="submit">Find land <span>→</span></button></form>
+    </section>
+    <section class="intro section shell" id="estate"><div><p class="eyebrow">Welcome to Red Rock</p><h2>Land with room<br>for what matters.</h2></div><div class="intro-copy"><p>Red Rock Estate is a growing residential community. Explore current land opportunities, follow estate progress and arrange a visit with the sales team.</p><a class="text-link" href="#contact">Plan a site visit <span>→</span></a></div></section>
+    <section class="estate-image"><img src="assets/images/estate/estate-residential-street.webp" alt="Residential street at Red Rock Estate"><div class="estate-image-caption"><span>Red Rock Estate</span><strong>Residential living, thoughtfully planned.</strong></div></section>
+    <section class="land-section section" id="land"><div class="shell"><div class="section-heading"><div><p class="eyebrow">Available land</p><h2>Choose your block.</h2></div><p>Current listings are shown below. Confirm availability, land size and price directly with the estate team.</p></div><div class="listing-controls" aria-label="Filter available land"><label>Search blocks<input type="search" id="search" placeholder="e.g. Block 1"></label><label>Availability<select id="status-filter"><option value="">All blocks</option><option>Available</option><option>Reserved</option><option>Sold</option></select></label></div><div class="listings" id="property-grid" aria-live="polite"></div></div></section>
+    <section class="progress-section" id="progress"><div class="shell progress-layout"><div class="progress-copy"><p class="eyebrow light">On the ground</p><h2>Progress you can see.</h2><p>Supplied estate imagery shows construction activity, roadworks and infrastructure across the development.</p><a class="text-link light-link" href="#contact">Ask about the estate <span>→</span></a></div><div class="progress-images"><img src="assets/images/development/estate-utilities-road.webp" alt="Estate utilities and access road works"><img src="assets/images/development/estate-boundary-works.webp" alt="Boundary construction works at the estate"></div></div></section>
+    <section class="contact-section section" id="contact"><div class="shell contact-layout"><div class="contact-copy"><p class="eyebrow">Enquiries</p><h2>Let's talk land.</h2><p>Share what you are looking for and your WhatsApp enquiry will include the selected block and contact details.</p><a id="whatsapp-direct" class="whatsapp-action" href="#contact" aria-label="WhatsApp contact" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.8L.2 24l6.6-1.7a11.8 11.8 0 0 0 5.3 1.3h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6-3.5-8.3Zm-8.4 18.1h-.1c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.9 1 1-3.8-.2-.4a9.8 9.8 0 0 1-1.5-5.1c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.9-9.8 9.9Zm5.4-7.4c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-.9 1.1-.3.2-.6.1c-1.8-.9-2.9-1.6-4-3.6-.1-.3 0-.4.1-.6l.5-.5c.2-.2.2-.3.3-.5s0-.4 0-.5c-.1-.1-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.4s-1 1-1 2.4 1 2.8 1.1 3 .2.3.4.5c2.4 3.6 4.7 4.7 6.5 5.3.5.2.9.2 1.2.1.4-.1 1.8-.7 2.1-1.4s.3-1.3.2-1.4c-.1-.2-.3-.2-.6-.4Z"/></svg></a></div><form id="form" class="enquiry-form"><label>Your name<input required name="name" autocomplete="name"></label><label>Phone number<input required name="phone" type="tel" autocomplete="tel"></label><label>Block of interest<select id="block-select" name="block"><option value="">Not sure yet</option></select></label><label>Your message<textarea name="message" rows="4" placeholder="How can we help?"></textarea></label><button type="submit" class="button button-dark">Send WhatsApp enquiry <span>→</span></button><p id="message" aria-live="polite"></p></form></div></section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-layout"><a class="brand" href="#home"><img src="assets/images/branding/red-rock-estate-official-logo.jpg" alt="Red Rock Estate — A New Standard of Living"></a><p>Residential land enquiries in Papua New Guinea.</p><a class="footer-link" href="#contact">Book a visit</a><a class="footer-tiktok" href="https://www.tiktok.com/@red.rock.estate?_r=1&amp;_t=ZS-9CEtkTYVqi1" target="_blank" rel="noopener" aria-label="Red Rock Estate on TikTok" title="Red Rock Estate on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 5.7a5.4 5.4 0 0 1-3.5-3.5h-2.8v13.1a2.4 2.4 0 1 1-1.7-2.3V10c-4.2-.6-7.2 3.4-5.5 7.3 1.7 4 7.3 4.7 10 1.3 1-1.2 1.1-2.4 1.1-3.2V8.7a8.2 8.2 0 0 0 4.8 1.5V7.4a5.3 5.3 0 0 1-2.4-1.7Z"/></svg></a><small>© <span id="year"></span> Red Rock Estate. Information subject to confirmation.</small></div></footer>
+  <a class="whatsapp-float" id="whatsapp-float" href="#contact" aria-label="WhatsApp contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.8L.2 24l6.6-1.7a11.8 11.8 0 0 0 5.3 1.3h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6-3.5-8.3Zm-8.4 18.1h-.1c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.9 1 1-3.8-.2-.4a9.8 9.8 0 0 1-1.5-5.1c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.9-9.8 9.9Zm5.4-7.4c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-.9 1.1-.3.2-.6.1c-1.8-.9-2.9-1.6-4-3.6-.1-.3 0-.4.1-.6l.5-.5c.2-.2.2-.3.3-.5s0-.4 0-.5c-.1-.1-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.4s-1 1-1 2.4 1 2.8 1.1 3 .2.3.4.5c2.4 3.6 4.7 4.7 6.5 5.3.5.2.9.2 1.2.1.4-.1 1.8-.7 2.1-1.4s.3-1.3.2-1.4c-.1-.2-.3-.2-.6-.4Z"/></svg></a>
+  <script src="blocks.js"></script><script src="script.js"></script>
+</body>
+</html>

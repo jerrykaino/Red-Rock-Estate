@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150" role="img" aria-labelledby="title">
+  <title>Red Rock Estate</title>
+  <path fill="#d7192a" d="m61 38 29-31 24 25 22-18 38 44-37-17-19 13-27-20-28 19z"/>
+  <path fill="#caa85e" d="M45 61c47-10 115-10 160 0-45-4-113-4-160 0z"/>
+  <text x="42" y="100" fill="#d7192a" font-family="Arial,sans-serif" font-size="62" font-weight="900" letter-spacing="-3">RED</text>
+  <text x="176" y="100" fill="#ffffff" font-family="Arial,sans-serif" font-size="62" font-weight="900" letter-spacing="-3">ROCK</text>
+  <path stroke="#caa85e" stroke-width="3" d="M44 120h55m239 0h55"/>
+  <text x="112" y="130" fill="#caa85e" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="14">ESTATE</text>
+</svg>
